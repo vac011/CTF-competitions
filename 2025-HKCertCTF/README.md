@@ -6,7 +6,7 @@
 
 ## content
 
-HITCON CTF 2024
+HITCON CTF 2025
 
 | Category | Challenge | Intro | Folder | WP | AC | Solved |
 | -------- | --------- | ----- | ------ | -- | -- | ------ |
